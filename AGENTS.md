@@ -1,5 +1,9 @@
 # Repository instructions
 
+Before edits, follow the [task loop](docs/workflow.md#task-loop). Keep the task record outside Git.
+Run `python scripts\kb\check_task.py --plan $task` first. Run it without `--plan` before submission.
+See [local commands and tests](docs/development.md#commands-and-test-locations) and the [required checks](docs/workflow.md#always-merge-finished-work-into-main-and-deploy-it).
+
 ## Knowledge Base First (Required)
 
 Always use KB search when you must find, search, or move through the repository.
